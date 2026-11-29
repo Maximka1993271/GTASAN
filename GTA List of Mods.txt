@@ -47,7 +47,8 @@ Asset Autocollector
 AutoID
 AutoQTE v1.0
 Ballistics v2
-Beard Grow Mod
+Beard Grow Mod 
+Better Death UI v1.1
 Bike Flip v1.0
 Black Roads Fix
 Blade Burst v1.0
@@ -67,9 +68,11 @@ Cold Steam
 Collectibles on Radar v1.0.4
 Cop N Threat Radar
 CS Crosshair Console
+CST Loader
 Cutscene Director v1.1
 CutsceneController v1.2.0
 Damage Indicator v1.0
+Dead Driver v1.5.0
 DetachableScope v1.1
 DetachableSilencer v2.8
 Disable Radar On Foot
@@ -402,7 +405,7 @@ Police vehicles with megaphones v1.1
 Prizep Fix
 Proper Add Vehicles v0.4
 Proper Density Mod
-Proper Vehicle Damage v0.3
+Proper Vehicle Damage v0.4
 Race Maker v2
 Radio Off On Water
 Random Events With Drivers
@@ -567,6 +570,7 @@ Fixed Cam
 Fixed Cam Mod
 Flashing Wanted Stars
 Food Eating Fix
+Free Roam Subtitled v1.0
 Galo Cinza
 Gang Weapons Unlimited Randomizer (beta)
 Gangs Guns Variations
@@ -760,7 +764,7 @@ Time Payn Spray
 Time Till Hungry 3
 Tiring Sounds
 Toggle Hydraulics
-TrainCustomizer
+Train Customizer
 Tram77
 TweaksSAv180
 UnderTheBridge
