@@ -73,6 +73,14 @@ Cutscene Director v1.1
 CutsceneController v1.2.0
 Damage Indicator v1.0
 Dead Driver v1.5.0
+Delta Ghost Advanced Ammu Nation v0.1 ALPHA
+Delta Ghost ATM Banking System v1.0.0 ALPHA 16
+Delta Ghost Callout Studio v0.1.15 ALPHA
+Delta Ghost Crime Scene Tape v0.1.10 ALPHA
+Delta Ghost Equipment v0.8 ALPHA — Hotfix 19
+Delta Ghost Interactive NPC AI v0.1.6 ALPHA
+Delta Ghost Realistic System v2.0 ALPHA 06 — Hotfix 9
+Delta Ghost World Unlock v0.4.2 ALPH
 DetachableScope v1.1
 DetachableSilencer v2.8
 Disable Radar On Foot
@@ -325,6 +333,8 @@ Cursing While Honking
 DamixDriftCam v2.0.1.Beta
 Dead Car
 Death In Car
+Delta Ghost Real Traffic Advanced v1.6.1 ALPHA
+Delta Ghost Realistic Vehicle System v1.0.16 ALPHA 7
 Destructive Rhino Mod
 Detach Trailer
 Diesel
@@ -341,7 +351,7 @@ Exhaust Tweaker
 Exit from the other side
 Extra Car Functions
 Extra Colors On Paintjob Fix
-Final Fuel Mod v1.6.0
+Final Fuel Mod v1.7.0
 Fire On Driver
 Fix Bike Transfender Glitch
 Fix Car Fire On Water
@@ -419,7 +429,7 @@ Rhino noEP
 RhinoMBT
 Rules Mod
 Rural Car Repairs v3.0
-SA Styled Speedometer v3.2.1 Update (27/10/26)
+SA Styled Speedometer Update (30/11/26) v3.2.2
 Save License Plate
 Siren And Vigilante
 SkidBlow
@@ -629,7 +639,7 @@ Leviathan
 Light Destroyer
 Lighted barriers
 Lighthouse & Pyramid Fix v1.0.3
-Living Streets v3.9
+Living Streets Beta v3.0
 Long Trains
 Manhunt Sneak Kills
 Melee Weapons in the Trash
@@ -825,7 +835,7 @@ Appropriate HUD
 Brema HUD Preset
 Bully-ish HudUi v1.0
 ClassicHud v2.2
-Customizable HUD v2.0 Update (26/10/2026)
+Customizable HUD Update (30/11/26) v2.1
 Fancy Icon Border v0.1
 GTA IV HUD by AG v1.3 (+ SA style)
 GTA V HUD by DK22Pac
