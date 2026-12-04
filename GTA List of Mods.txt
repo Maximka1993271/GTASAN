@@ -40,14 +40,13 @@ Windowed Mode v3.0.1
 
 Asi Plugins
 
-24h TimeCycle
 Advanced Fireflies v2.1.0
 Animation Group Extender Fixed v2
-Asset Autocollector
+Asset Autocollector v1.3.2
 AutoID
 AutoQTE v1.0
 Ballistics v2
-Beard Grow Mod 
+Beard Grow Mod
 Better Death UI v1.1
 Bike Flip v1.0
 Black Roads Fix
@@ -63,7 +62,7 @@ Camera Response
 Camera shaking at high speeds v1.1
 Cheat Menu v3.52
 Cigarette and Antenna
-ClassicClouds
+ClassicClouds v1.0
 Cold Steam
 Collectibles on Radar v1.0.4
 Cop N Threat Radar
@@ -80,7 +79,7 @@ Delta Ghost Crime Scene Tape v0.1.10 ALPHA
 Delta Ghost Equipment v0.8 ALPHA — Hotfix 19
 Delta Ghost Interactive NPC AI v0.1.6 ALPHA
 Delta Ghost Realistic System v2.0 ALPHA 06 — Hotfix 9
-Delta Ghost World Unlock v0.4.2 ALPH
+Delta Ghost World Unlock v0.4.2 ALPHA
 DetachableScope v1.1
 DetachableSilencer v2.8
 Disable Radar On Foot
@@ -89,15 +88,16 @@ Doom in SA 0.1
 Dynamic Glass Shattering v2
 EdgeFX
 EffectLoader
-Enterable Hidden Interiors v3.8 Update v.26.11.17
-ExaustFX.SA
+Enterable Hidden Interiors Update v.(26.11.17)
+ExhaustFX.SA
 ExDisplay Patches v1.0.2
 Explosions
-Explosionsshake
+Explosions Shake
 Extended Gang Wars
 Eyefinder 92
-Fastload v1.4
-Fastloader 1.3
+Fastload v1.5
+Eyefinder 92
+FastLoader v1.4
 Fires & flames
 Fires and lights
 First Person Mod v3.0 Fixed
@@ -106,7 +106,7 @@ Fix Explosion
 Fixed dialogues with gangs
 Fixed Mouse Flight
 FluffyClouds
-Forza Horizon 5 Speedometer v5.1 Update 13-05-26
+Forza Horizon 5 Speedometer v5.1 Update (13.05.2026)
 FPV Drone
 Friendly Triads And Los Aztecas Fix
 Full Sprint Controller Disable
@@ -115,22 +115,21 @@ Functional Components
 GInput
 Glowing Pickups v1.0.3
 Graffiti Anywhere
-Pager from GTA 3 v1.0
+GTASAV Mod Bundle v3.2.0
 Gun Spread Fix v0.5.0
-Gunsmith Mod v0.4
+GunSmith Mod v0.4
 GunWeight v1.0
-HalfLife Heatseeker to SA
+Half-Life Heatseeker to SA
 HeliFix v1.5
 HookMenu
 III.VC.SA.SaveLoader v2.7
 ImFast Extended
 IMG Limit Adjuster for RoSA
-Improved Emergency Lights Update 22-09-26
+Improved Emergency Lights Update (22.09.2026)
 Improved Lamppost Lights
-ImprovedMove
+ImprovedMove v0.2.2
 InGameSubs v0.2.6.1
-Inventory System Expanded 2.0.6 (for v1.6)
-IV Anims v0.5
+Inventory System
 JetPack Hover Mode Fix
 Katamari Damacy
 KillConfirmationFX
@@ -140,32 +139,32 @@ MapFix
 Mod Shell
 Model Variations v11.3
 Money Messages v1.1
-MovingMoon v1.2
+MovingMoonSA v1.2
 MovingSirenLightsSA v1.1
-Multiplemarkers
+Multiple Markers
 NanoWindowMode v0.4
 Neutral Grip Extended
 NoMoreDeletedSaves
 Normal Map Plugin v1.01
-nosound
+Nosound
 NPC drop on ground
 OLA Extended v1.0.4
 Open Door Anim v1.2.2
+Pager from GTA 3 v1.0
 Persistent Exterior v3.8
 PoliceExtraSeats
 Proper Custom Radios - Beta 3
 Proper Ragdoll v23
-Pager
 Quebrar Motor
 RadarZoomMod
-Ragdoll Bullet Physics v1.4
+Ragdoll Bullet Physics
 Ragdoll Mod for GTA-SAMP
 Rain Extinguish Fire
 Rainbow With All the Colors v1.0
 Rampage Creator v1.2
 Real time
 ReloadSA
-ReverbSA
+ReverbSA v1.0
 Road Reflection Fix
 Roadsign Font HD
 Rubbish v1.3
@@ -180,7 +179,7 @@ SanFramezen
 SanVive Perspective Radar
 Save License Plate
 Screen Blood
-ScriptFixSA Update (2026-09-13)
+ScriptFixSA Update (13.09.2026)
 Simple Depth Buffer v1.1
 Simple Limit Adjuster IMG files
 Sixwheel Fix
@@ -194,7 +193,7 @@ Streaming Memory Limit
 StreamMemFix
 Super Johnsons Bros
 TeslaSpaceXThrusters
-The Birds Update
+The Birds Update v1.0
 Third Person RPG+ v1.0
 Transparent Menu v5
 Ultimate Dual Wielding v1.0
@@ -212,7 +211,8 @@ Vehs Handling Refined
 VehWeaponTurret v0.1
 Void Ultimate Aim System v1.0
 Volumetric Clouds Extended
-VoxelDestructionSA v1.0
+VoxelDestructionSA
+VStyleCam v1.0
 Wand VFX
 Weapon Icons TXD
 WeaponRecoilRE
@@ -777,6 +777,7 @@ Toggle Hydraulics
 Train Customizer
 Tram77
 TweaksSAv180
+Ultimate Grenade System v1.0
 UnderTheBridge
 Unlimited Camera Ammo
 VCS&LCS Side Missions
@@ -803,6 +804,7 @@ xCAM
 
 Graphic Mods
 
+24h TimeCycle
 Appropriate Graphics
 Appropriate PS2 Graphics v1.2
 Color Mod v2
