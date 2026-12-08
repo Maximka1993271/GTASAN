@@ -115,7 +115,7 @@ Functional Components
 GInput
 Glowing Pickups v1.0.3
 Graffiti Anywhere
-GTASAV Mod Bundle v3.2.0
+GTASAV Mod Bundle v3.3.0
 Gun Spread Fix v0.5.0
 GunSmith Mod v0.4
 GunWeight v1.0
@@ -178,6 +178,7 @@ SanAnSkateas Board Deck v1.2
 SanFramezen
 SanVive Perspective Radar
 Save License Plate
+Savegame Tweaks v0.5
 Screen Blood
 ScriptFixSA Update (13.09.2026)
 Simple Depth Buffer v1.1
