@@ -115,7 +115,7 @@ Functional Components
 GInput
 Glowing Pickups v1.0.3
 Graffiti Anywhere
-GTASAV Mod Bundle v3.3.0
+GTASAV Mod Bundle v3.5.3
 Gun Spread Fix v0.5.0
 GunSmith Mod v0.4
 GunWeight v1.0
@@ -352,7 +352,7 @@ Exhaust Tweaker
 Exit from the other side
 Extra Car Functions
 Extra Colors On Paintjob Fix
-Final Fuel Mod v1.7.0
+Final Fuel Mod v1.8.0
 Fire On Driver
 Fix Bike Transfender Glitch
 Fix Car Fire On Water
