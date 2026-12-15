@@ -119,6 +119,7 @@ GTASAV Mod Bundle v3.5.3
 Gun Spread Fix v0.5.0
 GunSmith Mod v0.4
 GunWeight v1.0
+Hair and Chain Physics
 Half-Life Heatseeker to SA
 HeliFix v1.5
 HookMenu
@@ -139,6 +140,7 @@ MapFix
 Mod Shell
 Model Variations v11.3
 Money Messages v1.1
+More Vehicles v0.9.2
 MovingMoonSA v1.2
 MovingSirenLightsSA v1.1
 Multiple Markers
@@ -154,7 +156,7 @@ Pager from GTA 3 v1.0
 Persistent Exterior v3.8
 PoliceExtraSeats
 Proper Custom Radios - Beta 3
-Proper Ragdoll v23
+Proper Ragdoll v13
 Quebrar Motor
 RadarZoomMod
 Ragdoll Bullet Physics
@@ -473,6 +475,7 @@ Vehicle Door Unlocker
 Vehicle Flags Changer
 Vehicle Immunities
 Vehicle Spawn Fix Update v.(26.11.26)
+Vehicle Spin Mod
 VehIK v1.2b
 Void Radio Wheel v0.7
 Voodoo Physics Fix
@@ -642,6 +645,7 @@ Lighted barriers
 Lighthouse & Pyramid Fix v1.0.3
 Living Streets Beta v3.0
 Long Trains
+Lunetas Funcionais v1
 Manhunt Sneak Kills
 Melee Weapons in the Trash
 MissionBalancingTool Update v.26.07.25
@@ -847,6 +851,7 @@ Mobile Font Fixed v1.0.1
 MoneyChangeHUD
 SA Mobile Hud v2.01.1
 TrilogyHudSA v1.2
+Universal Menu Overhaul
 VHud v0.981 Update (v20.09.26)
 WD2 Interface
 WeaponHUD v2.0
