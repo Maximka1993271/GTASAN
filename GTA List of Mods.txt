@@ -40,6 +40,7 @@ Windowed Mode v3.0.1
 
 Asi Plugins
 
+Advanced Dismemberment v1.0.9
 Advanced Fireflies v2.1.0
 Animation Group Extender Fixed v2
 Asset Autocollector v1.3.2
@@ -91,6 +92,7 @@ EffectLoader
 Enterable Hidden Interiors Update v.(26.11.17)
 ExhaustFX.SA
 ExDisplay Patches v1.0.2
+ExpandedClothingLimits v2
 Explosions
 Explosions Shake
 Extended Gang Wars
@@ -119,7 +121,7 @@ GTASAV Mod Bundle v3.5.3
 Gun Spread Fix v0.5.0
 GunSmith Mod v0.4
 GunWeight v1.0
-Hair and Chain Physics
+Hair and Chain Physics v1.2
 Half-Life Heatseeker to SA
 HeliFix v1.5
 HookMenu
@@ -136,6 +138,7 @@ Katamari Damacy
 KillConfirmationFX
 LaserScopeDotVC v1.0.2
 Light on bullet impact
+LVPGlassUVFi v4
 MapFix
 Mod Shell
 Model Variations v11.3
@@ -156,7 +159,7 @@ Pager from GTA 3 v1.0
 Persistent Exterior v3.8
 PoliceExtraSeats
 Proper Custom Radios - Beta 3
-Proper Ragdoll v13
+Proper Ragdoll v17
 Quebrar Motor
 RadarZoomMod
 Ragdoll Bullet Physics
@@ -221,6 +224,7 @@ Weapon Icons TXD
 WeaponRecoilRE
 WeaponWheel
 Wheel Cam from VC v1.0
+WinterFX v1.0
 
 
 
