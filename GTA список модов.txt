@@ -90,8 +90,8 @@ Dynamic Glass Shattering v2
 EdgeFX
 EffectLoader
 Enterable Hidden Interiors Update v.(26.11.17)
+Ex Display Patches v1.1.0
 ExhaustFX.SA
-ExDisplay Patches v1.0.2
 ExpandedClothingLimits v2
 Explosions
 Explosions Shake
@@ -184,6 +184,7 @@ SanFramezen
 SanVive Perspective Radar
 Save License Plate
 Savegame Tweaks v0.5
+SSAWindowFix v1.0.3
 Screen Blood
 ScriptFixSA Update (13.09.2026)
 Simple Depth Buffer v1.1
@@ -477,6 +478,7 @@ Vehicle Collision Shake
 Vehicle Color Randomizer
 Vehicle Door Unlocker
 Vehicle Flags Changer
+Vehicle Ground Fix 2.9
 Vehicle Immunities
 Vehicle Spawn Fix Update v.(26.11.26)
 Vehicle Spin Mod
@@ -765,7 +767,7 @@ Spray Can Stunlock Fix
 Star For Red
 Stealth Kill Camera
 Store Expulsion
-StoreRobbery v4
+StoreRobbery v4.0.1
 Stories Sprinting Fix
 Story Accessories v1.3
 Stowaway Mission Weapons Fix
@@ -853,6 +855,7 @@ GTA V HUD by DK22Pac
 HUDcolors
 Mobile Font Fixed v1.0.1
 MoneyChangeHUD
+RE4 Remake HUD v0.1
 SA Mobile Hud v2.01.1
 TrilogyHudSA v1.2
 Universal Menu Overhaul
