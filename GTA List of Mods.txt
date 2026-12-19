@@ -9,7 +9,7 @@ VC  gta-vc.exe v1.0
 Essentials Pack
 
 Silent’s ASI Loader v1.5
-Ultimate ASI Loader v10.0.2
+Ultimate ASI Loader v10.1.3
 CLEO v4.4.4
 CLEO v5.5.1
 CLEO+ v1.2.0
@@ -140,6 +140,7 @@ LaserScopeDotVC v1.0.2
 Light on bullet impact
 LVPGlassUVFi v4
 MapFix
+Merry Christmas Agent Carl
 Mod Shell
 Model Variations v11.3
 Money Messages v1.1
@@ -855,7 +856,7 @@ GTA V HUD by DK22Pac
 HUDcolors
 Mobile Font Fixed v1.0.1
 MoneyChangeHUD
-RE4 Remake HUD v0.1
+RE4 Remake HUD v0.2
 SA Mobile Hud v2.01.1
 TrilogyHudSA v1.2
 Universal Menu Overhaul
