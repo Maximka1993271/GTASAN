@@ -65,6 +65,7 @@ Cheat Menu v3.52
 Cigarette and Antenna
 ClassicClouds v1.0
 Cold Steam
+Collapse Animations v0.1
 Collectibles on Radar v1.0.4
 Cop N Threat Radar
 CS Crosshair Console
@@ -119,7 +120,7 @@ Glowing Pickups v1.0.3
 Graffiti Anywhere
 GTASAV Mod Bundle v3.5.3
 Gun Spread Fix v0.5.0
-GunSmith Mod v0.4
+GunSmith Mod v0.5
 GunWeight v1.0
 Hair and Chain Physics v1.2
 Half-Life Heatseeker to SA
@@ -138,6 +139,7 @@ Katamari Damacy
 KillConfirmationFX
 LaserScopeDotVC v1.0.2
 Light on bullet impact
+Live Traffic Radio v1.2.4
 LVPGlassUVFi v4
 MapFix
 Merry Christmas Agent Carl
@@ -178,6 +180,7 @@ SA Audio Limit Adjuster
 SA H-Optimize
 SA Point blank Executions v2.0
 SA Rampages
+SA ReImagined UI
 SABounce
 SAMP PortableGTA Fixed
 SanAnSkateas Board Deck v1.2
@@ -360,7 +363,7 @@ Exhaust Tweaker
 Exit from the other side
 Extra Car Functions
 Extra Colors On Paintjob Fix
-Final Fuel Mod v1.8.0
+Final Fuel Mod v1.9.0
 Fire On Driver
 Fix Bike Transfender Glitch
 Fix Car Fire On Water
@@ -424,7 +427,7 @@ Police vehicles with megaphones v1.1
 Prizep Fix
 Proper Add Vehicles v0.4
 Proper Density Mod
-Proper Vehicle Damage v0.4
+Proper Vehicle Damage v0.5
 Race Maker v2
 Radio Off On Water
 Random Events With Drivers
@@ -652,7 +655,7 @@ Lighted barriers
 Lighthouse & Pyramid Fix v1.0.3
 Living Streets Beta v3.0
 Long Trains
-Lunetas Funcionais v1
+Lunetas Funcionais v2
 Manhunt Sneak Kills
 Melee Weapons in the Trash
 MissionBalancingTool Update v.26.07.25
@@ -768,7 +771,7 @@ Spray Can Stunlock Fix
 Star For Red
 Stealth Kill Camera
 Store Expulsion
-StoreRobbery v4.0.1
+StoreRobbery v4.0.2
 Stories Sprinting Fix
 Story Accessories v1.3
 Stowaway Mission Weapons Fix
@@ -788,7 +791,7 @@ Tiring Sounds
 Toggle Hydraulics
 Train Customizer
 Tram77
-TweaksSAv187
+TweaksSAv190
 Ultimate Grenade System v1.0
 UnderTheBridge
 Unlimited Camera Ammo
@@ -834,7 +837,7 @@ Proper Streaming v1.3
 Real Skybox v1.3.4
 RealVision Enhanced v1.01
 ReFX Reshade for GTA SA v0.0.4
-ReShade v6.8.0
+ReShade v6.9.1
 RGGSA2.0 ENB
 Shadows Settings Extender v2.1.2
 SkyGfx Extended v1.7
@@ -853,6 +856,7 @@ Customizable HUD Update (30/11/26) v2.1
 Fancy Icon Border v0.1
 GTA IV HUD by AG v1.3 (+ SA style)
 GTA V HUD by DK22Pac
+GTA6 HUD
 HUDcolors
 Mobile Font Fixed v1.0.1
 MoneyChangeHUD
