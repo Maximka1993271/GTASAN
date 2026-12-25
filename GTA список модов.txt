@@ -118,6 +118,7 @@ Functional Components
 GInput
 Glowing Pickups v1.0.3
 Graffiti Anywhere
+GTA6 Police Lights v1.1
 GTASAV Mod Bundle v3.5.3
 Gun Spread Fix v0.5.0
 GunSmith Mod v0.5
@@ -142,7 +143,7 @@ Light on bullet impact
 Live Traffic Radio v1.2.4
 LVPGlassUVFi v4
 MapFix
-Merry Christmas Agent Carl
+Merry Christmas Agent Carl v2
 Mod Shell
 Model Variations v11.3
 Money Messages v1.1
@@ -151,6 +152,7 @@ MovingMoonSA v1.2
 MovingSirenLightsSA v1.1
 Multiple Markers
 NanoWindowMode v0.4
+Natural Rain v1.1
 Neutral Grip Extended
 NoMoreDeletedSaves
 Normal Map Plugin v1.01
@@ -162,7 +164,7 @@ Pager from GTA 3 v1.0
 Persistent Exterior v3.8
 PoliceExtraSeats
 Proper Custom Radios - Beta 3
-Proper Ragdoll v17
+Proper Ragdoll v1.0
 Quebrar Motor
 RadarZoomMod
 Ragdoll Bullet Physics
@@ -180,7 +182,6 @@ SA Audio Limit Adjuster
 SA H-Optimize
 SA Point blank Executions v2.0
 SA Rampages
-SA ReImagined UI
 SABounce
 SAMP PortableGTA Fixed
 SanAnSkateas Board Deck v1.2
@@ -427,7 +428,7 @@ Police vehicles with megaphones v1.1
 Prizep Fix
 Proper Add Vehicles v0.4
 Proper Density Mod
-Proper Vehicle Damage v0.5
+Proper Vehicle Damage v0.6.2
 Race Maker v2
 Radio Off On Water
 Random Events With Drivers
@@ -862,7 +863,8 @@ Mobile Font Fixed v1.0.1
 MoneyChangeHUD
 RE4 Remake HUD v0.2
 SA Mobile Hud v2.01.1
-TrilogyHudSA v1.2
+SA ReImagined UI
+TrilogyHudSA v1.3
 Universal Menu Overhaul
 VHud v0.981 Update (v20.09.26)
 WD2 Interface
@@ -951,6 +953,7 @@ PedsEnEx v4.0
 PedSkills
 Police Searching
 Postman
+Proper Ped Density
 Ragdoll Bullet Physics v20/03/17
 Real Multiple Protagonists
 Real Peds
